@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
-import profileImage from "@assets/generated_images/Professional_developer_portrait_58a26d80.png";
+import profileImage from "@assets/generated_images/Professional_headshot_with_clean_background_ef3525dc.png";
 
 export default function Hero() {
   const scrollToContact = () => {
