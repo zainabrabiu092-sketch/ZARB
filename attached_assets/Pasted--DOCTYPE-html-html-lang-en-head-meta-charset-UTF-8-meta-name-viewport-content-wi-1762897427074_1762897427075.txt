@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZARBVIBECODEIT - Vibe Coding Portfolio</title>
+<style>
+  /* General Styles */
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { background: linear-gradient(135deg, #2c003e, #000000); color: #fff; scroll-behavior: smooth; }
+  a { text-decoration: none; color: inherit; }
+  section { padding: 80px 20px; text-align: center; }
+  h1,h2,h3 { margin-bottom: 20px; }
+  p { margin-bottom: 20px; line-height: 1.6; }
+
+  /* Navigation */
+  nav { position: sticky; top: 0; background: rgba(0,0,0,0.8); display: flex; justify-content: space-between; align-items: center; padding: 15px 50px; z-index: 1000; }
+  nav .logo { font-size: 24px; font-weight: bold; color: #9b59b6; }
+  nav ul { list-style: none; display: flex; gap: 20px; }
+  nav ul li a { color: #fff; font-weight: 500; transition: color 0.3s; }
+  nav ul li a:hover { color: #9b59b6; }
+
+  /* Hero */
+  #hero { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+  #profile-photo { width: 150px; height: 150px; border-radius: 50%; border: 4px solid #9b59b6; object-fit: cover; margin-bottom: 20px; }
+  #hero button { padding: 12px 30px; border: none; border-radius: 25px; background: #9b59b6; color: #fff; font-weight: bold; cursor: pointer; transition: background 0.3s; }
+  #hero button:hover { background: #b470e0; }
+
+  /* Sections */
+  section { max-width: 1000px; margin: auto; }
+  .services, .portfolio { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+  .card { background: rgba(255,255,255,0.05); border-radius: 15px; padding: 20px; width: 300px; transition: transform 0.3s, box-shadow 0.3s; }
+  .card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(155,89,182,0.5); }
+
+  /* Buttons */
+  button, .btn { cursor: pointer; padding: 10px 25px; border-radius: 25px; border: none; background: #9b59b6; color: #fff; font-weight: bold; transition: background 0.3s; }
+  button:hover, .btn:hover { background: #b470e0; }
+
+  /* Contact Form */
+  form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto; }
+  input, textarea { padding: 10px; border-radius: 10px; border: none; }
+  textarea { resize: none; height: 100px; }
+
+  /* Footer */
+  footer { padding: 40px 20px; border-top: 1px solid #9b59b6; margin-top: 50px; }
+
+  /* Animations */
+  .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* Back-to-top button */
+  #backToTop { position: fixed; bottom: 30px; right: 30px; padding: 10px 15px; border-radius: 50%; background: #9b59b6; color: #fff; border: none; cursor: pointer; display: none; font-size: 18px; }
+
+  /* Dark mode toggle */
+  #darkModeToggle { position: fixed; top: 15px; right: 15px; padding: 8px 12px; border-radius: 25px; background: #9b59b6; color: #fff; border: none; cursor: pointer; z-index:1001; }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">ZARBVIBECODEIT</div>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero">
+  <!-- Replace 'profile-placeholder.jpg' with your own photo anytime -->
+  <img id="profile-photo" src="profile-placeholder.jpg" alt="Your Photo">
+  <h1>Hi, I’m Zainab — Vibe Coding Specialist</h1>
+  <p>I build, fix, and customize digital projects using modern tools like Replit, Cursor, Base44, Lovable, Emergent, and Claude.</p>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">Hire Me</button>
+</section>
+
+<!-- About Me Section -->
+<section id="about" class="fade-in">
+  <h2>About Me</h2>
+  <p>My name is <strong>Rabiu Zainab</strong>, and I specialize in <strong>Vibe Coding</strong> — a flexible, creative style of building and fixing digital projects using smart tools and clean code methods.</p>
+  <p>I focus on:</p>
+  <ul>
+    <li>Replit project setup</li>
+    <li>Debugging and fixing errors</li>
+    <li>Custom script edits</li>
+    <li>Small automations</li>
+    <li>Fast project adjustments</li>
+    <li>Clean, modern interface structure</li>
+  </ul>
+  <p><strong>Tools I use:</strong> Replit, Cursor, Base44, Lovable, Emergent, Claude</p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="fade-in">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Replit App Creation</h3>
+      <p>Build simple, functional Replit apps with clean structure and easy customization.</p>
+    </div>
+    <div class="card">
+      <h3>Replit Debugging</h3>
+      <p>Fix bugs, errors, and broken logic fast and efficiently.</p>
+    </div>
+    <div class="card">
+      <h3>Vibe Coding Customization</h3>
+      <p>Improve existing projects with clean workflow and coding tools.</p>
+    </div>
+    <div class="card">
+      <h3>Script Fixing</h3>
+      <p>Correct scripts, remove errors, and optimize code for stability.</p>
+    </div>
+    <div class="card">
+      <h3>Simple Automations</h3>
+      <p>Create small automations to save time and handle repeated tasks.</p>
+    </div>
+    <div class="card">
+      <h3>Website / Dashboard Setup</h3>
+      <p>Build lightweight, responsive dashboards or websites ready for upgrades.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="fade-in">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <div class="card">
+      <h3>Replit Debugging Fix</h3>
+      <p>Debugged a broken Replit project and made it run smoothly.</p>
+      <p><strong>Tools:</strong> Replit, Cursor</p>
+      <button class="btn">View Project</button>
+    </div>
+    <div class="card">
+      <h3>Custom Vibe Coding Interface</h3>
+      <p>Built a clean interface for a mini dashboard. Responsive, lightweight, editable.</p>
+      <p><strong>Tools:</strong> Replit, Base44, Emergent</p>
+      <button class="btn">View Project</button>
+    </div>
+    <div class="card">
+      <h3>Script Cleanup + Optimization</h3>
+      <p>Took a messy script, cleaned and optimized it for speed and readability.</p>
+      <p><strong>Tools:</strong> Cursor, Lovable, Replit</p>
+      <button class="btn">View Project</button>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="fade-in">
+  <h2>Contact Me</h2>
+  <p>Let’s work together. Fill the form or reach out directly through email or social media.</p>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Hire Me Now</button>
+  </form>
+  <p>Email: your-email-here</p>
+  <p>Social icons placeholders</p>
+</section>
+
+<!-- Footer -->
+<footer class="fade-in">
+  <p>© 2025 ZARBVIBECODEIT | Simple. Clean. Vibe Coding.</p>
+</footer>
+
+<!-- Back-to-top Button -->
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- Dark Mode Toggle -->
+<button id="darkModeToggle" onclick="toggleDarkMode()">Dark Mode</button>
+
+<script>
+  // Fade-in animation on scroll
+  const faders = document.querySelectorAll('.fade-in');
+  const options = { threshold: 0.2 };
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
+  }, options);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+
+  // Back-to-top button
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', ()=> { backToTop.style.display = window.scrollY > 300 ? 'block' : 'none'; });
+
+  // Dark mode toggle
+  function toggleDarkMode(){
+    document.body.classList.toggle('dark-mode');
+    if(document.body.classList.contains('dark-mode')){
+      document.body.style.background = '#000';
+      document.body.style.color = '#fff';
+    } else {
+      document.body.style.background = 'linear-gradient(135deg, #2c003e, #000000)';
+      document.body.style.color = '#fff';
+    }
+  }
+</script>
+
+</body>
+</html>
