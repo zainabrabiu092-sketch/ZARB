@@ -75,7 +75,7 @@ export default function Contact() {
 
               <Button
                 type="submit"
-                className="w-full rounded-full text-base font-bold"
+                className="w-full rounded-full text-base font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/50"
                 size="lg"
                 data-testid="button-submit-contact"
               >

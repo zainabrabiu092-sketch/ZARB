@@ -28,7 +28,7 @@ export default function Hero() {
 
       <Button
         size="lg"
-        className="rounded-full text-base font-bold"
+        className="rounded-full text-base font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/50"
         onClick={scrollToContact}
         data-testid="button-hire-me"
       >

@@ -62,7 +62,7 @@ export default function Portfolio() {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="hover-elevate active-elevate-2 transition-all duration-300 bg-card/30 backdrop-blur-sm border-card-border flex flex-col"
+              className="hover-elevate active-elevate-2 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_10px_40px_rgba(155,89,182,0.3)] bg-card/30 backdrop-blur-sm border-card-border hover:border-primary/50 flex flex-col"
               data-testid={`card-project-${index}`}
             >
               <CardHeader>
@@ -89,7 +89,7 @@ export default function Portfolio() {
               <CardFooter>
                 <Button
                   variant="default"
-                  className="w-full rounded-full"
+                  className="w-full rounded-full transition-all duration-300 hover:-translate-y-0.5"
                   data-testid={`button-view-project-${index}`}
                 >
                   View Project
