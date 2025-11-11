@@ -87,7 +87,7 @@ export default function Contact() {
             <div className="mt-8 pt-6 border-t border-border">
               <div className="flex items-center justify-center gap-2 text-muted-foreground">
                 <Mail className="h-4 w-4" />
-                <span data-testid="text-email">contact@zarbvibecodeit.com</span>
+                <span data-testid="text-email">zainabrabiu092@gmail.com</span>
               </div>
             </div>
           </CardContent>
