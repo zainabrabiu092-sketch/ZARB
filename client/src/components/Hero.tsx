@@ -13,8 +13,8 @@ export default function Hero() {
       id="hero"
       className="min-h-screen flex flex-col items-center justify-center px-4 py-20 text-center"
     >
-      <Avatar className="w-36 h-36 mb-6 border-4 border-primary" data-testid="img-profile">
-        <AvatarImage src={profileImage} alt="Zainab Profile Photo" />
+      <Avatar className="w-[250px] h-[250px] mb-5 border-4 border-primary transition-transform duration-300 hover:scale-105" data-testid="img-profile">
+        <AvatarImage src={profileImage} alt="Zainab Profile Photo" className="object-cover" />
         <AvatarFallback className="text-4xl bg-primary/20">ZR</AvatarFallback>
       </Avatar>
 
