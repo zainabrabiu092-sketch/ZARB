@@ -19,6 +19,36 @@ export default function Portfolio() {
       description: "Took a messy script, cleaned and optimized it for speed and readability.",
       tools: ["Cursor", "Lovable", "Replit"],
     },
+    {
+      title: "E-commerce Website Build",
+      description: "Created a fully functional online store with product catalog and shopping cart features.",
+      tools: ["Replit", "Claude", "Lovable"],
+    },
+    {
+      title: "Task Management App",
+      description: "Developed a clean task tracker with real-time updates and user-friendly interface.",
+      tools: ["Replit", "Base44", "Cursor"],
+    },
+    {
+      title: "API Integration Project",
+      description: "Connected multiple third-party APIs to streamline data flow and automation.",
+      tools: ["Cursor", "Replit", "Claude"],
+    },
+    {
+      title: "Responsive Landing Page",
+      description: "Designed and built a modern landing page optimized for all device sizes.",
+      tools: ["Lovable", "Replit", "Emergent"],
+    },
+    {
+      title: "Authentication System Setup",
+      description: "Implemented secure user login and registration with password encryption.",
+      tools: ["Replit", "Claude", "Cursor"],
+    },
+    {
+      title: "Real-time Chat Application",
+      description: "Built a live messaging platform with instant notifications and user presence.",
+      tools: ["Replit", "Base44", "Claude"],
+    },
   ];
 
   return (
